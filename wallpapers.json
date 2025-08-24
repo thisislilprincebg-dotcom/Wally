@@ -1,0 +1,12 @@
+[
+  {
+    "id": "wp_0001",
+    "title": "Montagne dorate",
+    "category": "paesaggi",
+    "kind": "image",
+    "previewURL": "https://example.com/previews/montagne.jpg",
+    "contentURL": "https://example.com/full/montagne.jpg",
+    "credit": "Foto royalty-free",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/"
+  }
+]
